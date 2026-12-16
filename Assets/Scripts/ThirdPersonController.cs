@@ -7,7 +7,7 @@ public class ThirdPersonController : MonoBehaviour
 {
     public Transform cam;
 
-    public float moveSpeed = 6f;
+    public float moveSpeed = 14f;
     public float jumpForce = 7f;
     public float mouseSensitivity = 0.12f;
     public float cameraDistance = 5f;
